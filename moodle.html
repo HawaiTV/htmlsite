@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nawfel Messafa - Installation PC</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+    <nav class="main-nav">
+        <!-- Logo rond centré -->
+        <img src="user.png" alt="Logo" class="nav-logo">
+
+        <button class="nav-btn" onclick="scrollToSection('about')">À propos</button>
+        <button class="nav-btn" onclick="scrollToSection('skills')">Compétences</button>
+        <button class="nav-btn" onclick="scrollToSection('experience')">Expériences</button>
+        <button class="nav-btn" onclick="scrollToSection('formations')">Formations</button>
+        <button class="nav-btn" onclick="scrollToSection('projects')">Projets</button>
+        <button class="nav-btn" onclick="scrollToSection('hobbies')">Hobbies</button>
+        <button class="nav-btn" onclick="window.location.href='mailto:mon@email.com'">Contact</button>
+    </nav>
+</header>
+
+<main class="container">
+
+    <!-- Section Profil -->
+    <section id="about" class="profile-section">
+        <div class="profile-img-container">
+            <img src="user.png" alt="Photo de Nawfel Messafa" class="profile-img">
+        </div>
+        <h1>Nawfel Messafa</h1>
+        <p class="important">
+            Passionné par l’informatique et spécialisé dans tout ce qui est <strong>Installation PC</strong>, configuration et maintenance.
+        </p>
+    </section>
+
+    <!-- Section Compétences -->
+    <section id="skills">
+        <h2>Mes compétences techniques</h2>
+        <div class="skills-container">
+            <div class="skill-card skill-installation">
+                <h3>Installation PC et Maintenance</h3>
+                <div class="skill-level">
+                    <div class="skill-progress"></div>
+                </div>
+            </div>
+            <div class="skill-card skill-html">
+                <h3>HTML</h3>
+                <div class="skill-level">
+                    <div class="skill-progress"></div>
+                </div>
+            </div>
+            <div class="skill-card skill-css">
+                <h3>CSS</h3>
+                <div class="skill-level">
+                    <div class="skill-progress"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Expériences -->
+    <section id="experience">
+        <h2>Expériences professionnelles</h2>
+        <div class="experience-container">
+            <div class="experience-card">
+                <h3>ALI PHONE</h3>
+                <p><em>Stagiaire - Réparation de téléphone et relation client</em></p>
+            </div>
+            <div class="experience-card">
+                <h3>EGA STRASBOURG</h3>
+                <p><em>4 mois - Caissier et relation client</em></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Formations -->
+    <section id="formations">
+        <h2>Formations</h2>
+        <div class="formation-container">
+            <div class="formation-card">
+                <p>Bac Pro Systèmes numériques</p>
+            </div>
+            <div class="formation-card">
+                <p>Diplôme National du Brevet</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Projets -->
+    <section id="projects">
+        <h2>Projets</h2>
+        <div class="projects-container">
+            <div class="project-card">
+                <h3><a href="https://www.yorkhost.fr" target="_blank">YorkHost</a></h3>
+                <p>Co-président de l'entreprise spécialisée dans l'hébergement web et les solutions informatiques pour particuliers et professionnels.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Hobbies / Qualités -->
+    <section id="hobbies">
+        <h2>Hobbies & Qualités</h2>
+        <div class="hobbies-container">
+            <div class="hobby-card">
+                <h3>Qualités</h3>
+                <ul>
+                    <li>Ponctuel</li>
+                    <li>Sérieux</li>
+                    <li>À l’écoute</li>
+                    <li>Autonome</li>
+                </ul>
+            </div>
+            <div class="hobby-card">
+                <h3>Loisirs</h3>
+                <ul>
+                    <li>Football</li>
+                    <li>Codage</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<!-- Footer fixé en bas -->
+<footer id="contact">
+    <p>© 2025 - Nawfel Messafa</p>
+    <p>Contact : nmessafa8@gmail.com</p>
+</footer>
+
+<script>
+function scrollToSection(id) {
+    document.getElementById(id).scrollIntoView({ behavior: 'smooth' });
+}
+
+// Animation des barres de compétence avec effet bounce
+window.addEventListener('DOMContentLoaded', () => {
+    const skills = [
+        { selector: '.skill-installation .skill-progress', width: '75%' },
+        { selector: '.skill-html .skill-progress', width: '25%' },
+        { selector: '.skill-css .skill-progress', width: '25%' }
+    ];
+
+    skills.forEach(skill => {
+        const elem = document.querySelector(skill.selector);
+        if(elem){
+            setTimeout(() => {
+                elem.style.width = skill.width;
+                elem.classList.add('bounce');
+            }, 500);
+        }
+    });
+});
+</script>
+
+</body>
+</html>
